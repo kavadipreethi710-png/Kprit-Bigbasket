@@ -1,0 +1,43 @@
+.user-menu {
+  position: relative;
+  margin-left: 20px;
+}
+
+.user-icon {
+  background: white;
+  border: 2px solid #84c225;
+  border-radius: 50%;
+  width: 43px;
+  height: 43px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.user-icon:hover {
+  background: #84c225;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 160px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 13px 16px;
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+}
+
+.dropdown-menu a:hover {
+  background: #84c225;
+  color: white;
+}

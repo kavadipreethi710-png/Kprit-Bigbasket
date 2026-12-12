@@ -1,0 +1,169 @@
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  min-height: 75px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+  box-sizing: border-box;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  overflow: visible;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #84c225;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: #333333;
+}
+
+/* Menu Links */
+
+.menu-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  overflow: visible;
+}
+
+.menu-links > a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.menu-links > a:hover {
+  color: #84c225;
+}
+
+/* Cart */
+
+.cart-link {
+  background: #84c225;
+  color: white !important;
+  padding: 11px 20px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart-link:hover {
+  background: #689f18;
+  transform: translateY(-2px);
+}
+
+/* Cart Count */
+
+.cart-count {
+  background: white;
+  color: #84c225;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* User Profile */
+
+.user-menu {
+  position: relative;
+  display: inline-block;
+  z-index: 1001;
+}
+
+.user-icon {
+  width: 42px;
+  height: 42px;
+  border: 2px solid #84c225;
+  border-radius: 50%;
+  font-size: 23px;
+  cursor: pointer;
+  background: white;
+}
+
+.user-icon:hover {
+  background: #eaf5dc;
+}
+
+/* User Dropdown */
+
+.user-menu .dropdown-menu {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  width: 165px;
+  padding: 5px 0;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.user-menu .dropdown-menu a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 21px;
+  color: #333333;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.user-menu .dropdown-menu a:hover {
+  background: #84c225;
+  color: white;
+}
+
+/* Page Content */
+
+.page-content {
+  width: 100%;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding: 15px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu-links > a {
+    font-size: 14px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+}

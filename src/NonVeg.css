@@ -1,0 +1,163 @@
+/* Main Page */
+
+.nonveg-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #f7f7f5;
+  font-family: Arial, sans-serif;
+}
+
+/* Green Heading */
+
+.nonveg-heading {
+  width: 100%;
+  background: #84c225;
+  padding: 22px 10px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.nonveg-heading h2 {
+  color: black;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Products Section */
+
+.nonveg-products {
+  padding: 0 6% 35px;
+}
+
+/* Product Grid */
+
+.nonveg-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Product Card */
+
+.nonveg-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+  transition: 0.3s ease;
+}
+
+.nonveg-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image */
+
+.nonveg-card img {
+  width: 100%;
+  height: 190px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.nonveg-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Product Details */
+
+.nonveg-details {
+  padding: 15px 17px 18px;
+}
+
+.nonveg-details h3 {
+  color: #333;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.nonveg-details p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.nonveg-details h4 {
+  color: #216b36;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+/* Add To Basket Button */
+
+.nonveg-details button {
+  width: 100%;
+  height: 40px;
+  background: #84c225;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nonveg-details button:hover {
+  background: #65a51b;
+}
+
+/* Footer */
+
+.nonveg-footer {
+  width: 100%;
+  background: #123f25;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+.nonveg-footer h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.nonveg-footer p {
+  font-size: 12px;
+  margin: 7px 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+  .nonveg-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .nonveg-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .nonveg-products {
+    padding: 0 4% 25px;
+  }
+
+  .nonveg-heading h2 {
+    font-size: 22px;
+  }
+
+  .nonveg-card img {
+    height: 140px;
+  }
+
+  .nonveg-details {
+    padding: 10px;
+  }
+}
