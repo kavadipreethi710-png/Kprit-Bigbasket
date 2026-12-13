@@ -2,7 +2,7 @@ import React from 'react';
 import './Home.css';
 
 import { useDispatch } from 'react-redux';
-import { addToCart } from './cartSlice';
+import { addToCart } from './cartSlice.js';
 import { toast } from 'react-toastify';
 
 function Home() {
