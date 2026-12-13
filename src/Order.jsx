@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useSelector, useDispatch } from "react-redux";
-import { clearCart } from "./cartSlice";
+import { clearCart } from "./cartSlice.js";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 import { addToCart } from "./cartSlice.js";

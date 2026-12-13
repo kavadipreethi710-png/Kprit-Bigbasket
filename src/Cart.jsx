@@ -8,7 +8,7 @@ import {
   clearCart,
   increaseQuantity,
   decreaseQuantity
-} from "./cartSlice";
+} from "./cartSlice.js";
 
 import { toast } from "react-toastify";
 import "./Cart.css";
