@@ -3,6 +3,7 @@ import { useSelector, useDispatch } from "react-redux";
 import { clearCart } from "./cartSlice";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
+import { addToCart } from "./cartSlice.js";
 import "./Order.css";
 
 function Order() {

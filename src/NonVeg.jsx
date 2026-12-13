@@ -1,7 +1,7 @@
 import React from 'react';
 import './NonVeg.css';
 import { useDispatch } from 'react-redux';
-import { addToCart } from './cartSlice';
+import { addToCart } from './cartSlice.js';
 import { toast } from 'react-toastify';
 
 function NonVeg() {
